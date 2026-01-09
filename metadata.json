@@ -1,0 +1,7 @@
+{
+  "name": "StyleFit AI",
+  "description": "An AI-powered appearance preview app helping users visualize hairstyles and beard styles before trying them in real life.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
